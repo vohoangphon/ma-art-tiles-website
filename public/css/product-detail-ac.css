@@ -1,0 +1,42 @@
+/* ================= PRODUCT DETAIL PAGE STYLES — ANH CERAMICS (product-detail-ac-*.html) ================= */
+/* Biến dùng chung xem tại :root trong style.css. Khung chung (gallery, tiêu đề...) nằm ở
+   product-detail-shared.css. File này chỉ chứa phần đặc thù của trang chi tiết Anh Ceramics: danh
+   sách thông số dạng liệt kê (không SKU, không viền — khác trang M&A vì đây là hàng gia dụng hoàn
+   thiện, không phải vật liệu bán theo mã). */
+
+.pdetail-specs-inline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: var(--font-manrope);
+  font-size: 14px;
+  color: var(--color-gray-100);
+}
+
+.pdetail-specs-inline li strong {
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+/* Điểm nhấn nét vẽ lam trên men ngà cho mẫu "Hồi Ức Chàm" (hoa văn vẽ tay, không phải ảnh chụp thật).
+   Vẽ qua ::after (không set background-image trực tiếp trên .pdetail-swatch) để không ghi đè
+   background-image của các biến thể --flat/--installed/--texture dùng chung. */
+.pdetail-swatch--indigo-strokes {
+  position: relative;
+}
+
+.pdetail-swatch--indigo-strokes::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    100deg,
+    rgba(48, 74, 140, 0.3) 0%,
+    rgba(48, 74, 140, 0.3) 2%,
+    transparent 2%,
+    transparent 16%
+  );
+}

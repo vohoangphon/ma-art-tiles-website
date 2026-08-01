@@ -1,0 +1,78 @@
+/* ================= LOGIN PAGE STYLES (login.html) ================= */
+/* Biến dùng chung xem tại :root trong style.css. Style form input dùng chung nằm ở forms-shared.css. */
+
+.auth-hero {
+  position: relative;
+  width: 100%;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 140px 20px 60px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.auth-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 880px;
+  box-sizing: border-box;
+  padding: 48px;
+  background-color: #fff;
+  border-radius: 4px;
+  box-shadow: 0 24px 60px rgba(20, 18, 14, 0.25);
+}
+
+.auth-card-title {
+  margin: 0 0 32px;
+  font-family: var(--font-ma-clayton);
+  font-weight: 400;
+  font-size: clamp(32px, 4vw, 44px);
+  color: var(--color-gray-100);
+  text-align: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.auth-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-family: var(--font-manrope);
+  font-size: 14px;
+  color: var(--color-slate);
+}
+
+.auth-links a {
+  color: var(--color-gray-100);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media screen and (max-width: 480px) {
+  .auth-card {
+    padding: 32px 24px;
+  }
+}

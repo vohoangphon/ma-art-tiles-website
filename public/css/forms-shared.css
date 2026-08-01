@@ -1,0 +1,62 @@
+/* ================= FORM PRIMITIVES (dùng chung nhiều trang) ================= */
+/* Biến dùng chung xem tại :root trong style.css. Dùng cho mọi form nhập liệu trên site
+   (login.html, contact.html...) để không lặp lại style input/label/textarea ở từng trang. */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-field label {
+  font-family: var(--font-manrope);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-gray-100);
+}
+
+.form-field input,
+.form-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid rgba(30, 27, 22, 0.18);
+  border-radius: 8px;
+  background-color: #fff;
+  font-family: var(--font-manrope);
+  font-size: 15px;
+  color: var(--color-gray-100);
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: var(--color-slate);
+  opacity: 0.7;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--color-teal);
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row .form-field {
+  flex: 1;
+  min-width: 0;
+}
+
+@media screen and (max-width: 480px) {
+  .form-row {
+    flex-direction: column;
+  }
+}

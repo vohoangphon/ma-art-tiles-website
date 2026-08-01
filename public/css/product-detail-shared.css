@@ -1,0 +1,183 @@
+/* ================= PRODUCT DETAIL SHARED STYLES ================= */
+/* Biến dùng chung xem tại :root trong style.css. File này chứa phần khung dùng chung cho MỌI trang
+   chi tiết sản phẩm (product-detail-ma-*.html và product-detail-ac-*.html): tiêu đề, gallery ảnh,
+   khung thông tin. Phần đặc thù riêng brand (SKU, bảng thông số, nút CTA) nằm ở product-detail.css
+   (M&A) và product-detail-ac.css (Anh Ceramics). */
+
+/* ---------- Tiêu đề sản phẩm ---------- */
+.pdetail-hero {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 56px 30px 0;
+}
+
+.pdetail-title {
+  margin: 0;
+  font-family: var(--font-ma-clayton);
+  font-weight: 400;
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.1;
+  color: var(--color-gray-100);
+}
+
+/* ---------- Gallery + Thông tin ---------- */
+.pdetail-body {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 40px 30px 120px;
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+}
+
+.pdetail-gallery {
+  flex: 0 0 45%;
+  max-width: 620px;
+  display: flex;
+  gap: 16px;
+  /* Màu nền của mẫu — mỗi trang sản phẩm set giá trị riêng qua inline style. */
+  --swatch-base: #5c1015;
+  --swatch-accent: var(--swatch-base);
+}
+
+.pdetail-thumbs {
+  flex: 0 0 76px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pdetail-thumb {
+  width: 76px;
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  border-radius: 6px;
+  border: 1.5px solid transparent;
+  overflow: hidden;
+  cursor: pointer;
+  background: none;
+  box-shadow: 0 0 0 0 transparent;
+  transition: box-shadow 0.2s ease;
+}
+
+.pdetail-thumb:hover {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px var(--color-slate);
+}
+
+.pdetail-thumb.active {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px var(--color-terracotta);
+}
+
+.pdetail-thumb .pdetail-swatch {
+  width: 100%;
+  height: 100%;
+}
+
+.pdetail-main-image {
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Placeholder men gốm theo tông màu của từng mẫu (chưa có ảnh chụp thật).
+   Mỗi trang set --swatch-base qua inline style trên .pdetail-gallery; 3 biến thể dưới đây chỉ
+   đổi kiểu bóng/vân, không hard-code màu, để dùng chung cho mọi tông màu. */
+.pdetail-swatch {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: var(--swatch-base);
+}
+
+.pdetail-swatch--flat {
+  background-image:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.22) 0%, transparent 50%),
+    radial-gradient(circle at 70% 75%, rgba(0, 0, 0, 0.28) 0%, transparent 55%);
+}
+
+.pdetail-swatch--installed {
+  background-image:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, transparent 40%),
+    radial-gradient(circle at 65% 80%, rgba(0, 0, 0, 0.32) 0%, transparent 55%);
+}
+
+.pdetail-swatch--texture {
+  background-image: repeating-linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.08) 4%,
+    transparent 4%,
+    transparent 8%
+  );
+}
+
+.pdetail-info {
+  flex: 1;
+  min-width: 0;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 4px;
+}
+
+.pdetail-desc {
+  margin: 0;
+  font-family: var(--font-manrope);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-slate);
+}
+
+.pdetail-price {
+  margin: 0;
+  font-family: var(--font-google-sans-code);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-gray-100);
+}
+
+.pdetail-cta {
+  align-self: flex-start;
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 900px) {
+  .pdetail-body {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .pdetail-gallery {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .pdetail-info {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .pdetail-hero {
+    padding: 40px 20px 0;
+  }
+
+  .pdetail-body {
+    padding: 32px 20px 80px;
+  }
+
+  .pdetail-thumbs {
+    flex: 0 0 56px;
+  }
+
+  .pdetail-thumb {
+    width: 56px;
+  }
+}

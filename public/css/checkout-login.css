@@ -1,0 +1,73 @@
+/* ================= CHECKOUT LOGIN GATE STYLES (checkout-login.html) ================= */
+/* Biến dùng chung xem tại :root trong style.css. Style form input dùng chung nằm ở forms-shared.css.
+   Trang này khác login.html (đăng nhập chung ở header) — đây là bước đăng nhập bắt buộc trước khi
+   thanh toán, được điều hướng tới từ nút "Thanh toán" ở cart.html. */
+
+.checkout-login-section {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 72px 30px 160px;
+}
+
+.checkout-login-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 220px;
+}
+
+.checkout-login-col {
+  flex: 0 1 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.checkout-login-heading {
+  margin: 0;
+  font-family: var(--font-google-sans-code);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-gray-100);
+}
+
+.checkout-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkout-login-submit {
+  width: 100%;
+}
+
+.checkout-login-forgot,
+.checkout-login-signup {
+  font-family: var(--font-manrope);
+  font-size: 14px;
+  color: var(--color-gray-100);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.checkout-login-col--secondary {
+  padding-top: 4px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 900px) {
+  .checkout-login-grid {
+    gap: 56px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .checkout-login-section {
+    padding: 56px 20px 96px;
+  }
+
+  .checkout-login-col {
+    flex: 1 1 100%;
+  }
+}

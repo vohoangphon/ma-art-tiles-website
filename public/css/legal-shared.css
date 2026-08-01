@@ -1,0 +1,98 @@
+/* ================= LEGAL / GUIDE PAGE STYLES (dùng chung: support.html, ordering-guide.html) ================= */
+/* Biến dùng chung xem tại :root trong style.css. Hai trang này có cùng bố cục: tiêu đề căn giữa +
+   các block nội dung dạng văn bản dài (H2 mục lớn, H3 mục con, đoạn văn, danh sách), nên gộp chung
+   1 file CSS thay vì lặp lại ở từng trang. */
+
+.legal-hero {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 72px 30px 56px;
+  text-align: center;
+}
+
+.legal-hero-title {
+  margin: 0;
+  font-family: var(--font-ma-clayton);
+  font-weight: 400;
+  font-size: clamp(36px, 4.5vw, 60px);
+  line-height: 1.1;
+  color: var(--color-gray-100);
+  text-transform: uppercase;
+}
+
+.legal-hero-subtext {
+  margin: 16px 0 0;
+  font-family: var(--font-manrope);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-slate);
+}
+
+.legal-section {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 40px 30px;
+  border-top: 1px solid var(--Zeus-7);
+}
+
+.legal-section:last-of-type {
+  padding-bottom: 96px;
+}
+
+.legal-section-title {
+  margin: 0 0 20px;
+  font-family: var(--font-google-sans-code);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--color-gray-100);
+}
+
+.legal-subtitle {
+  margin: 32px 0 10px;
+  font-family: var(--font-google-sans-code);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-gray-100);
+}
+
+.legal-text {
+  margin: 0 0 12px;
+  font-family: var(--font-manrope);
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-slate);
+}
+
+.legal-list,
+.legal-list-ordered {
+  margin: 0 0 12px;
+  padding-left: 20px;
+  font-family: var(--font-manrope);
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-slate);
+}
+
+.legal-list li,
+.legal-list-ordered li {
+  margin-bottom: 4px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 640px) {
+  .legal-hero {
+    padding: 56px 20px 40px;
+  }
+
+  .legal-section {
+    padding: 32px 20px;
+  }
+
+  .legal-section:last-of-type {
+    padding-bottom: 64px;
+  }
+}

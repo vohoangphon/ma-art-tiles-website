@@ -1,0 +1,50 @@
+/* ================= ANIMATION: reveal-on-scroll + entrance ================= */
+/* .is-visible được gắn bởi public/js/scroll-reveal.js khi phần tử .reveal xuất hiện trong viewport */
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Hero nằm ngay above-the-fold — chạy ngay khi tải trang, không chờ cuộn */
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-content > * {
+    animation: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .hero-content > *:nth-child(1) { animation-delay: 0.05s; }
+  .hero-content > *:nth-child(2) { animation-delay: 0.15s; }
+  .hero-content > *:nth-child(3) { animation-delay: 0.25s; }
+  .hero-content > *:nth-child(4) { animation-delay: 0.35s; }
+  .hero-content > *:nth-child(5) { animation-delay: 0.45s; }
+  .hero-content > *:nth-child(6) { animation-delay: 0.55s; }
+}
+
+/* Tôn trọng người dùng đã bật "giảm chuyển động" ở hệ điều hành/trình duyệt */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero-content > * {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

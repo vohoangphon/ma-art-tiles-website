@@ -1,0 +1,42 @@
+/* ================= PRODUCT DETAIL PAGE STYLES — M&A (product-detail-ma-*.html) ================= */
+/* Biến dùng chung xem tại :root trong style.css. Khung chung (gallery, tiêu đề...) nằm ở
+   product-detail-shared.css. File này chỉ chứa phần đặc thù của trang chi tiết M&A: dòng SKU
+   và bảng thông số dạng viền trên/dưới. */
+
+.pdetail-sku {
+  margin: 0;
+  font-family: var(--font-google-sans-code);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-gray-100);
+}
+
+.pdetail-specs {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 0;
+  border-top: 1px solid var(--Zeus-7);
+  border-bottom: 1px solid var(--Zeus-7);
+}
+
+.pdetail-spec-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-manrope);
+  font-size: 14px;
+}
+
+.pdetail-spec-row dt {
+  color: var(--color-slate);
+}
+
+.pdetail-spec-row dd {
+  margin: 0;
+  font-weight: 500;
+  color: var(--color-gray-100);
+  text-align: right;
+}

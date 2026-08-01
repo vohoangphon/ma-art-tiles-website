@@ -1,0 +1,244 @@
+/* ================= PROJECT CASE STUDY STYLES (project-detail-*.html) ================= */
+/* Biến dùng chung xem tại :root trong style.css. File này chỉ chứa style riêng cho các trang chi
+   tiết dự án (case study), tiền tố lớp .pcase-. */
+
+.pcase-hero {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 56px 30px 32px;
+}
+
+.pcase-title {
+  margin: 0;
+  font-family: var(--font-ma-clayton);
+  font-weight: 400;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.1;
+  color: var(--color-gray-100);
+  text-align: center;
+}
+
+.pcase-cover,
+.pcase-full-image {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 30px 64px;
+}
+
+.pcase-cover-img,
+.pcase-full-image img,
+.pcase-swatch {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 42vw, 640px);
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Mô phỏng hệ brise-soleil gạch đất nung xoay lớp — placeholder trung thực thay cho ảnh chụp thật
+   (ảnh stock ngẫu nhiên sẽ sai lệch hoàn toàn so với mô tả "gạch đất nung xếp lớp"). */
+.pcase-swatch {
+  background-color: #9a5530;
+  background-image:
+    repeating-linear-gradient(112deg, rgba(255, 210, 170, 0.28) 0, rgba(255, 210, 170, 0.28) 6px, transparent 6px, transparent 28px),
+    repeating-linear-gradient(112deg, rgba(30, 14, 6, 0.4) 0, rgba(30, 14, 6, 0.4) 5px, transparent 5px, transparent 28px);
+  background-position: 0 0, 14px 10px;
+}
+
+.pcase-intro {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 30px 64px;
+}
+
+.pcase-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.pcase-intro-visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.pcase-eyebrow {
+  margin: 0 0 16px;
+  font-family: var(--font-google-sans-code);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--color-slate);
+}
+
+.pcase-heading {
+  margin: 0 0 24px;
+  font-family: var(--font-google-sans-code);
+  font-size: clamp(24px, 2vw, 56px);
+  font-weight: 300;
+  line-height: 1.3;
+  color: var(--color-gray-100);
+}
+
+.pcase-intro-content .pcase-heading {
+  width: 50%;
+  margin: 0 0 24px;
+  font-family: var(--font-ma-clayton);
+  font-size: clamp(36px, 4vw, 56px);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-gray-100);
+}
+
+.pcase-heading--center {
+  text-align: center;
+}
+
+.pcase-meta {
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pcase-meta-row {
+  display: flex;
+  gap: 8px;
+  font-family: var(--font-manrope);
+  font-size: 14px;
+}
+
+.pcase-meta-row dt {
+  font-weight: 600;
+  color: var(--color-gray-100);
+}
+
+.pcase-meta-row dt::after {
+  content: ":";
+}
+
+.pcase-meta-row dd {
+  margin: 0;
+  color: var(--color-slate);
+}
+
+.pcase-text {
+  margin: 0;
+  font-family: var(--font-manrope);
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-slate);
+}
+
+.pcase-intro-content .pcase-text {
+  width: 50%;
+}
+
+
+
+.pcase-centered {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 30px 64px;
+  text-align: center;
+}
+
+.pcase-text--center {
+  text-align: center;
+}
+
+.pcase-split {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 30px 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.pcase-split-content {
+  padding-right: 20px;
+}
+
+.pcase-split-visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  /* Hình dạng "vòm" giống về.html — bo tròn phía trên, vuông phía dưới */
+  border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+}
+
+.pcase-duo {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 0 30px 120px;
+}
+
+.pcase-duo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.pcase-duo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media screen and (max-width: 900px) {
+
+  .pcase-intro-grid,
+  .pcase-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .pcase-split-content {
+    padding-right: 0;
+  }
+
+  .pcase-duo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .pcase-hero {
+    padding: 40px 20px 24px;
+  }
+
+  .pcase-cover,
+  .pcase-full-image,
+  .pcase-intro,
+  .pcase-split {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .pcase-duo {
+    padding: 0 20px 80px;
+  }
+}

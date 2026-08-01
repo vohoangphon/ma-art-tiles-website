@@ -1,0 +1,140 @@
+/* ================= CONTACT PAGE STYLES (contact.html) ================= */
+/* Biến dùng chung xem tại :root trong style.css. Style form input dùng chung nằm ở forms-shared.css. */
+.contact-hero {
+  position: relative;
+  width: 100%;
+  min-height: 640px;
+  padding: 60px 5vw 96px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.contact-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-card {
+  position: relative;
+  z-index: 1;
+  width: 100% !important;
+  max-width: 1180px !important;
+  margin: 0 auto !important;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 60px;
+  padding: 50px;
+  background: #fff;
+  border-radius: 4px;
+}
+
+.contact-card-content,
+.contact-form {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  min-width: 0;
+  width: 100%;
+}
+
+.form-field input,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-hero-title {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 72px 30px 32px;
+  text-align: center;
+}
+
+.contact-title {
+  margin: 0;
+  font-family: var(--font-ma-clayton);
+  font-weight: 400;
+  font-size: clamp(36px, 4.5vw, 60px);
+  color: var(--color-gray-100);
+}
+
+.contact-card-title {
+  margin: 0 0 16px;
+  font-family: var(--font-ma-clayton);
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.2;
+  color: var(--color-gray-100);
+}
+
+.contact-card-text {
+  margin: 0 0 28px;
+  font-family: var(--font-manrope);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-slate);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-submit {
+  width: 100%;
+  align-self: flex-start;
+  padding: 14px 40px;
+}
+
+@media screen and (max-width: 900px) {
+  .contact-hero {
+    min-height: auto;
+    padding: 40px 24px 70px;
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+    max-width: 700px !important;
+    gap: 35px;
+    padding: 40px;
+  }
+}
+
+@media screen and (max-width: 520px) {
+  .contact-hero {
+    padding: 24px 16px 56px;
+  }
+
+  .contact-card {
+    width: 100% !important;
+    padding: 28px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-submit {
+    width: 100%;
+  }
+}
